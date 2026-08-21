@@ -1,0 +1,18 @@
+CV — Data Scientist
+
+Expérience :
+- 3 ans en tant que Data Scientist chez [Entreprise], secteur retail.
+- Développement de modèles de prédiction de churn en Python (scikit-learn, XGBoost).
+- Écriture de requêtes SQL complexes sur PostgreSQL pour l'exploration de données.
+- Mise en place de pipelines ETL avec pandas et Airflow.
+- Visualisation de résultats avec Plotly et Power BI.
+- Collaboration avec les équipes produit pour définir des KPIs.
+
+Compétences techniques :
+Python, SQL, PostgreSQL, scikit-learn, XGBoost, pandas, Airflow, Plotly, Git, Docker (notions).
+
+Formation :
+Master en Data Science, 2021.
+
+Remplace ce fichier par ton propre CV (format texte brut) avant de lancer :
+    python src/matching.py --cv data/exemple_cv.txt

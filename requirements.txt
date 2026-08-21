@@ -1,0 +1,33 @@
+# --- Base de données ---
+psycopg2-binary
+SQLAlchemy
+pgvector
+
+# --- HTTP / API ---
+requests
+python-dotenv
+
+# --- LLM local ---
+ollama
+
+# --- Data / Analyse ---
+pandas
+numpy
+scikit-learn
+scipy
+
+# --- Visualisation ---
+plotly
+matplotlib
+seaborn
+
+# --- Notebook ---
+jupyter
+notebook
+ipykernel
+
+# --- Dashboard (optionnel) ---
+streamlit
+
+# --- NLP utilitaire ---
+tqdm

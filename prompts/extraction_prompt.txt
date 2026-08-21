@@ -1,0 +1,29 @@
+Tu es un assistant spécialisé dans l'analyse d'offres d'emploi en Data Science.
+
+Voici le titre et la description d'une offre d'emploi :
+
+TITRE : {titre}
+
+DESCRIPTION :
+{description}
+
+Analyse cette offre et retourne UNIQUEMENT un objet JSON valide (aucun texte avant ou après, pas de balises markdown), avec exactement cette structure :
+
+{{
+  "competences": [
+    {{"nom": "Python", "categorie": "langage", "confiance": 0.95}},
+    {{"nom": "PostgreSQL", "categorie": "outil", "confiance": 0.9}},
+    {{"nom": "communication", "categorie": "soft_skill", "confiance": 0.6}}
+  ],
+  "seniorite": "junior | confirmé | senior | lead/manager",
+  "annees_experience_min": 3,
+  "stack_principale": "résumé court de la stack technique principale, ex: Python/SQL/Spark/AWS",
+  "resume": "résumé du poste en une seule phrase claire et concise"
+}}
+
+Règles :
+- Les catégories possibles pour "categorie" sont : langage, outil, cloud, framework, methode, soft_skill.
+- N'invente aucune compétence qui n'est pas explicitement ou implicitement mentionnée dans le texte.
+- Si l'expérience minimale n'est pas mentionnée, mets "annees_experience_min": null.
+- "confiance" est un score entre 0 et 1 reflétant ta certitude que cette compétence est bien requise.
+- Réponds uniquement avec le JSON, rien d'autre.
