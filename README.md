@@ -18,6 +18,24 @@ Ce projet répond à une question très concrète : *plutôt que de lire des cen
 5. Comparer son propre profil (CV) aux offres pour identifier les compétences manquantes (*gap analysis*).
 6. Visualiser les résultats dans un mini-dashboard **Streamlit**.
 
+## 📊 Résultats de l'analyse
+
+### Compétences les plus demandées
+
+![Top 25 des compétences les plus citées](assets/newplot1.png)
+
+### Compétences et salaires
+
+![Salaire moyen estimé par compétence](assets/newplot2.png)
+
+### Choix du nombre de clusters
+
+![Score de silhouette](assets/newplot4.png)
+
+### Clustering sémantique des offres
+
+![Projection PCA des clusters](assets/newplot3.png)
+
 ## 🏗️ Architecture
 
 ```
